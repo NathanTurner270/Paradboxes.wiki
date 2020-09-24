@@ -1,0 +1,1 @@
+No way that this is for led Control. Only works on analogs. Guess what I just said. Because who knows
