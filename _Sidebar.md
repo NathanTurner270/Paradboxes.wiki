@@ -29,7 +29,7 @@
  <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Communication">- Communcation</a></ul>
  <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Strip-Control">- Strip Control</a></ul>
  <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Setup">- Setup</a></ul>
- <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/- Action-Events"Action Events</a></ul>
+ <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Action-Events">- Action Events</a></ul>
  </details>
 </ul>
 </details>
