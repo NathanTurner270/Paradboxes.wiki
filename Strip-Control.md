@@ -1,0 +1,1 @@
+Control the strip... Control the strip
