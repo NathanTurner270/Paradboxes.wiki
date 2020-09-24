@@ -1,1 +1,1 @@
-Send me your location let's... Focus on communicating.
+Send me your location let's... Focus on communication.
