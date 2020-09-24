@@ -5,11 +5,11 @@
  <details>
  <summary>Getting Started</summary>
  <br>
- <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Setting-up">Setting up</a></ul>
- <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Initialize-Board">Initializing Board</a></ul>
- <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Controlling-LED-Strip">Controlling LED Strip</a></ul>
- <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Communicating-With-Bluetooth">Communicating With Bluetooth</a></ul>
- <ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Controlling-Action-Events">Controlling Action Events</a></ul>
+ <ol><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Setting-up">Setting up</a></ol>
+ <ol><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Initialize-Board">Initializing Board</a></ol>
+ <ol><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Controlling-LED-Strip">Controlling LED Strip</a></ol>
+ <ol><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Communicating-With-Bluetooth">Communicating With Bluetooth</a></ol>
+ <ol><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Controlling-Action-Events">Controlling Action Events</a></ol>
  </details>
 </ul>
 <ul>
