@@ -2,5 +2,5 @@
 <details>
 <summary>Documentation</summary>
 <br>
-<ul>Setting up</ul>
+<ul><a href="https://github.com/NathanTurner270/Paradboxes/wiki/Setting-up">Setting up</a></ul>
 </details>
